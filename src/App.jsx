@@ -8,7 +8,7 @@ import {
 } from 'lucide-react'
 import './App.css'
 
-const API = 'http://localhost:5050/api'
+const API = 'https://vivaahverse-backend-eh29.onrender.com/api'
 
 export default function App() {
   const [active, setActive] = useState('Dashboard')
