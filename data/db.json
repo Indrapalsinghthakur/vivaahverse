@@ -1,0 +1,30 @@
+{
+  "guests": [
+    {
+      "id": "11c8ac94-0781-40ee-ae1d-ade81cceba09",
+      "name": "Rahul Sharma",
+      "phone": "9876543210",
+      "family": "Sharma Family",
+      "members": 4,
+      "rsvp": "Confirmed",
+      "createdAt": "2026-12-20T11:01:36.638Z"
+    },
+    {
+      "id": "b2d92843-440d-40fe-918a-07dd00db35d8",
+      "name": "Jay Prakash Kumar",
+      "phone": "6364667632",
+      "family": "Prakash",
+      "members": 4,
+      "rsvp": "Confirmed",
+      "createdAt": "2026-12-20T11:05:02.397Z"
+    }
+  ],
+  "tables": [
+    {
+      "id": "765c92e9-60c2-401c-a058-4214f36b0110",
+      "name": "8",
+      "capacity": 4,
+      "area": "VIP"
+    }
+  ]
+}
